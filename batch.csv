@@ -1,0 +1,6 @@
+order,parcel,origin,lane,weight_oz
+A11,P01,East,Local,12
+A11,P02,East,Local,20
+B12,P03,East,Far,12
+C13,P04,West,Local,12
+D14,P05,West,Far,20
