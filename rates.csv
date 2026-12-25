@@ -1,0 +1,6 @@
+parcel,origin,lane,weight_oz,warehouse_usd,own_usd
+P04,West,Local,12,6.00,5.60
+P02,East,Local,20,8.00,7.25
+P03,East,Far,12,10.00,8.00
+P05,West,Far,20,13.00,11.25
+P01,East,Local,12,6.00,5.40
